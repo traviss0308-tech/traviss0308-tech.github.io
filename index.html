@@ -874,6 +874,9 @@
 
     .preview-cta {
       margin-top: 12px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
     }
 
     .chip-list {
@@ -969,6 +972,57 @@
     .link-pill.live {
       border-color: rgba(196, 54, 54, 0.5);
       background: var(--red-soft);
+      color: #ffb3b3;
+    }
+
+    /* Article (guide) card */
+    .article-card {
+      display: block;
+      background: var(--surface);
+      border: 1px solid rgba(212, 175, 55, 0.35);
+      border-radius: var(--radius);
+      overflow: hidden;
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .article-thumb {
+      display: block;
+      width: 100%;
+      height: auto;
+      background: #fff;
+    }
+
+    .article-body {
+      padding: 14px 16px 16px;
+    }
+
+    .article-tag {
+      display: inline-block;
+      font-size: 10.5px;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      color: var(--gold);
+      margin-bottom: 6px;
+    }
+
+    .article-title {
+      font-size: 15.5px;
+      font-weight: 700;
+      line-height: 1.4;
+    }
+
+    .article-desc {
+      font-size: 12.5px;
+      color: var(--muted);
+      margin-top: 6px;
+    }
+
+    .article-more {
+      display: inline-block;
+      margin-top: 10px;
+      font-size: 12.5px;
+      font-weight: 700;
       color: #ffb3b3;
     }
 
@@ -1274,6 +1328,7 @@
           </div>
           <div class="preview-cta">
             <a class="link-pill live" href="https://kmong.com/gig/891493" target="_blank" rel="noopener">10,000원 · 크몽에서 보기 ↗</a>
+            <a class="link-pill" href="field-english-30.html">30개 표현 표로 읽기 →</a>
           </div>
         </div>
       </div>
@@ -1295,6 +1350,23 @@
           </div>
         </div>
       </div>
+    </section>
+
+    <section class="section" aria-label="칼럼·가이드">
+      <div class="section-head">
+        <h2 class="section-title">칼럼 · 가이드</h2>
+        <span class="section-tag">무료로 읽기</span>
+      </div>
+
+      <a class="article-card" href="field-english-30.html">
+        <img class="article-thumb" src="field-english-vol5-cover.png" alt="축구 필드 영어 30개 포켓 카드 — MAN ON!·PRESS! 카드" width="1600" height="1200" loading="lazy" />
+        <div class="article-body">
+          <span class="article-tag">FIELD ENGLISH · VOL.5</span>
+          <div class="article-title">해외축구 중계에서 들리는 그 말, 필드에서 바로 외치는 축구 영어 30개</div>
+          <p class="article-desc">MAN ON!부터 KEEPER'S!까지 — 경기 중에 실제로 가장 많이 외치는 짧은 말 30개를 한글 발음·뜻·쓰는 상황과 함께 표로 정리했습니다.</p>
+          <span class="article-more">글 읽기 →</span>
+        </div>
+      </a>
     </section>
 
     <section class="section" aria-label="포켓 카드 7종">
